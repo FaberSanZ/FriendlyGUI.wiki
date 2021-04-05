@@ -1,1 +1,28 @@
 Extension 
+
+- [ ] VK_KHR_acceleration_structure
+- [ ] VK_KHR_ray_tracing_pipeline
+- [ ] VK_KHR_ray_query
+- [ ] VK_KHR_pipeline_library
+- [ ] VK_EXT_conservative_rasterization
+- [ ] VK_EXT_inline_uniform_block
+- [ ] VK_KHR_multiview
+- [ ] VK_EXT_conditional_rendering
+- [ ] VK_KHR_fragment_shading_rate
+- [ ] VK_KHR_buffer_device_address) 
+- [ ] VK_KHR_synchronization2)
+- [x] VK_KHR_uniform_buffer_standard_layout 
+- [ ] VK_EXT_robustness2 
+- [ ] VK_EXT_extended_dynamic_state 
+- [ ] VK_KHR_deferred_host_operations
+- [ ] VK_KHR_device_group_creation 
+- [ ] VK_KHR_device_group 
+- [ ] VK_KHR_external_fence 
+- [ ] VK_KHR_external_memory 
+- [ ] VK_KHR_external_semaphore 
+- [ ] VK_KHR_sampler_ycbcr_conversion 
+- [ ] VK_EXT_memory_priority 
+- [ ] VK_KHR_draw_indirect_count
+- [ ] VK_EXT_inline_uniform_block 
+- [ ] VK_KHR_8bit_storage 
+- [ ] VK_KHR_16bit_storage 
